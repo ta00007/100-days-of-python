@@ -1,0 +1,6 @@
+file = open("file1.txt","r")
+file2 = open("file2.txt","r")
+# file = file.split()
+# file2 = file2.split()
+print([i for i in file])
+print([j for j in file2])
